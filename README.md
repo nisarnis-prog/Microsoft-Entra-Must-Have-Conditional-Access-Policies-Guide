@@ -9,7 +9,7 @@
 **Instagram [@nisarmohammed](https://www.instagram.com/nisarmohammed/)**  
 Version 1.0.0
 
-**[Download the complete illustrated beginner PDF guide](docs/Microsoft-Entra-Conditional-Access-Beginners-Guide.pdf?raw=true)** · **[Read the PDF on GitHub](docs/Microsoft-Entra-Conditional-Access-Beginners-Guide.pdf)** · **[v1.0.0 release](https://github.com/nisarnis-prog/Microsoft-Entra-Conditional-Access-Guide/releases/tag/v1.0.0)**
+**[Download the complete illustrated beginner PDF guide](docs/Microsoft-Entra-Conditional-Access-Beginners-Guide.pdf?raw=true)** · **[Read the PDF on GitHub](docs/Microsoft-Entra-Conditional-Access-Beginners-Guide.pdf)** · **[v1.0.0 release](https://github.com/nisarnis-prog/Microsoft-Entra-Must-Have-Conditional-Access-Policies-Guide/releases/tag/v1.0.0)**
 
 A step-by-step guide for junior identity, system and Microsoft 365 administrators. It covers six Conditional Access policy examples and two practices for recovery and safe deployment.
 
